@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+table{
+       border-collapse: collapse;
+}
+th, td{
+    padding: 10px;
+    border: 1px solid black;    
+
+}
+.td-sobrenome{
+    background-color: red;
+    color: aliceblue;
+}
+.td-nome{
+    background-color: darkviolet;
+    color: yellowgreen;
+}
+.td-ruabobao{
+    background-color: blue;
+}
